@@ -1,50 +1,34 @@
-<h1 align="left">Olá, Bem vindo ao meu github.</h1>
+# Olá, eu sou o Jonatas 👋
 
-###
+Desenvolvedor em Recife (PE), com foco em **back-end com Java e Spring Boot**.
 
-<br clear="both">
+Hoje trabalho em um SaaS para psicólogos que já está em produção. Também estou cursando Análise e Desenvolvimento de Sistemas na UniFBV Wyden. Antes da tecnologia, me formei em Fisioterapia.
 
-<p align="left">Me chamo Jonatas, sou apaixonado por tecnologia.</p>
+## Projeto em destaque
 
-###
+**Agendador de Tarefas em Microsserviços**: a pessoa cadastra uma tarefa e recebe um e-mail quando ela está próxima. São quatro serviços:
 
-<h2 align="left">Sobre mim:</h2>
+| Serviço | O que faz | Tecnologias |
+| --- | --- | --- |
+| [bff-agendador-tarefas](https://github.com/Jonatas2402/bff-agendador-tarefas) | Porta de entrada, junta os outros serviços | OpenFeign, Swagger |
+| [usuario](https://github.com/Jonatas2402/usuario) | Cadastro e login | PostgreSQL, Spring Security, JWT |
+| [agendador-tarefas](https://github.com/Jonatas2402/agendador-tarefas) | Tarefas | MongoDB, MapStruct |
+| [notificacao](https://github.com/Jonatas2402/notificacao) | Envio de e-mail | Spring Mail, Thymeleaf |
 
-###
+## O que eu uso
 
-<p align="left">✨ Criando bugs desde 2024.<br>📚 Atualmente estudando Java/Springboot, JavaScript/Angular, postgres, docker.<br>🎯 Aprender e mudar o mundo cada dia.</p>
+| Área | Tecnologias |
+| --- | --- |
+| Back-end | Java, Spring Boot, Spring Data JPA, Spring Security, JWT, OpenFeign |
+| Bancos de dados | PostgreSQL, MySQL, MongoDB |
+| Testes | JUnit 5, Mockito |
+| Ferramentas | Git, Maven, Gradle, Docker, Swagger |
+| No trabalho | TypeScript, React |
 
-###
+## Estudando agora
 
-<h2 align="left">Trabalho com</h2>
+Spring Boot, testes automatizados e inglês.
 
-###
+## Contato
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-</div>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-</div>
-
-###
-<img src="https://raw.githubusercontent.com/Jonatas2402/Jonatas2402/output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jonatas2402&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Jonatas2402&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
+[LinkedIn](https://www.linkedin.com/in/jonatas-silva-a37b52217) · [jonatas.silva98@outlook.com.br](mailto:jonatas.silva98@outlook.com.br)
